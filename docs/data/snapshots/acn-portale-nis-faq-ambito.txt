@@ -62,7 +62,6 @@ CSIRT Italia
 Il Team dell'Agenzia per la risposta agli incidenti cyber
 Scopri CSIRT Italia
 Chi siamo
-Glossario
 Alert e Bollettini
 Pubblicazioni
 La settimana cibernetica
@@ -70,6 +69,7 @@ Operational Summary
 Divulgazione coordinata delle vulnerabilità
 Feed Pubblico MISP
 Domande frequenti
+Glossario
 NCC Italia
 NCC Italia
 L’Agenzia è Centro nazionale di coordinamento per l’Italia (NCC) ai sensi del D.L. 14 giugno 2021, n. 82 e del Regolamento (UE) 2021/887.
@@ -88,6 +88,7 @@ Centro di Valutazione e Certificazione Nazionale
 Certificazione e vigilanza
 NCCA
 OCSI
+Glossario
 E-Academy
 Lavora con noi
 Segnala un incidente informatico

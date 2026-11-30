@@ -1,7 +1,1489 @@
 {
-  "last_updated": "2026-11-30T04:04:37+00:00",
-  "total_events": 106,
+  "last_updated": "2026-11-30T15:11:44+00:00",
+  "total_events": 125,
   "events": [
+    {
+      "timestamp": "2026-11-30T15:11:42+00:00",
+      "id": "acn-portale-nis-faq-ruoli-e-procedure",
+      "name": "ACN FAQ - Ruoli e procedure",
+      "url": "https://www.acn.gov.it/portale/faq/nis/ruoli-e-procedure",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "d4f6721518744f18073f3510b7d491ad046f82ce778c553f95fe434cec830021",
+      "new_hash": "5a8ad2fd75c7b0b3bf1f3a180018752b05ef0160b594f6ec977b769da45fe882",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:11:39+00:00",
+      "id": "acn-portale-nis-faq-monitoraggio-vigilanza-esecuzione",
+      "name": "ACN FAQ - Monitoraggio, vigilanza ed esecuzione",
+      "url": "https://www.acn.gov.it/portale/faq/nis/monitoraggio-vigilanza-esecuzione",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "f83ed483e2ef441111e34843ea7303d94567cfba6937ac76c46ccce65fed1bae",
+      "new_hash": "35d222117ac1b43bee1c8a5e445c9f263aa64befb043489e04272c19afe3b79a",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:11:36+00:00",
+      "id": "acn-portale-nis-faq-categorizzazione",
+      "name": "ACN FAQ - Categorizzazione",
+      "url": "https://www.acn.gov.it/portale/faq/nis/categorizzazione",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "c561aaf55b07394e02d5410ed9f5f2374d3d28070db58222515296d3957819f4",
+      "new_hash": "e103d6321552f0a522bffc5bc592b6f7aa840ccc711880bbd22bb38671500de8",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:11:33+00:00",
+      "id": "acn-portale-nis-faq-aggiornamento-delle-informazioni",
+      "name": "ACN FAQ - Aggiornamento delle informazioni",
+      "url": "https://www.acn.gov.it/portale/faq/nis/aggiornamento-delle-informazioni",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "ad778928f391cf09cf0c41d8b132a4db6e61b6660fe65109761752ac64c588e0",
+      "new_hash": "494b55b9e2e6a816858b5fb98a01f33bc827f292c639689a40aa8f31668d31f6",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:11:30+00:00",
+      "id": "acn-portale-nis-faq-misure-di-sicurezza-e-notifica-di-incidenti",
+      "name": "ACN FAQ - Misure di sicurezza e notifica di incidenti",
+      "url": "https://www.acn.gov.it/portale/faq/nis/misure-di-sicurezza-e-notifica-di-incidenti",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "a41cd6c9014100a3fe150a914221c3db325f4806bdeb9cf1c4bb843cf721ddf8",
+      "new_hash": "44333830805151f888a64af84cea77215f079dd1b3b2e4a792ce0daa92aa84a0",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:11:26+00:00",
+      "id": "acn-portale-nis-faq-registrazione",
+      "name": "ACN FAQ - Registrazione",
+      "url": "https://www.acn.gov.it/portale/faq/nis/registrazione",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "9b23fca10398a2f037ba22a40bbd56c0253f3f12f05a3427958a1eb79d5af80e",
+      "new_hash": "831518d8a62eef543b5cd72a7281a925626b807ccde7810f07f7fd432bb7c532",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:11:23+00:00",
+      "id": "acn-portale-nis-faq-settori-sottosettori-e-tipologie-di-soggetto",
+      "name": "ACN FAQ - Settori, sottosettori e tipologie di soggetto",
+      "url": "https://www.acn.gov.it/portale/faq/nis/settori-sottosettori-e-tipologie-di-soggetto",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "e5416ee66556ef9e1bb65008e2439a153e7d9c0e1047eec25c86f64ba46f003d",
+      "new_hash": "c3721c137f1671b5c6900786c645031805aba89aadfceb0101bbbd6c8d8725d7",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:11:18+00:00",
+      "id": "acn-portale-nis-faq-ambito",
+      "name": "ACN FAQ - Ambito",
+      "url": "https://www.acn.gov.it/portale/faq/nis/ambito",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "d04d8638295aa7c7f357e53cce282fbd13685d4df1a075657ae96a89a2fc7e71",
+      "new_hash": "c384798dce96d39ce42e2de7c0fc66f37689bbda48db6bad016d7d9cc91b6920",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:11:14+00:00",
+      "id": "acn-portale-nis-faq-profili-generali",
+      "name": "ACN FAQ - Profili generali",
+      "url": "https://www.acn.gov.it/portale/faq/nis/profili-generali",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "6e2f15c8b5c53b812dff9a85c3d4e2ae111e5a67e9ef93ecaa32ff2ec7b34e80",
+      "new_hash": "c39a6e3cf94b957d769fb96708e85089764f65d542094acd937176348d80107e",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:11:10+00:00",
+      "id": "acn-nis-notizie-eventi",
+      "name": "ACN - Notizie ed eventi NIS",
+      "url": "https://www.acn.gov.it/portale/nis/notizie-ed-eventi",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "27e8aed795f42246f85ac98d2f6e4d2823d16328123340889340b8c3541bec21",
+      "new_hash": "961a99ddd6279defab628ccc777ecf752616625e3bd8c42626a0362b5e51bfde",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:11:08+00:00",
+      "id": "acn-nis-aggiornamento",
+      "name": "ACN - Aggiornamento delle informazioni",
+      "url": "https://www.acn.gov.it/portale/nis/aggiornamento-informazioni",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "d4854af7fdec2fe1e5748af4330a24b2523e92c8c5443075e7cd38bd01d88901",
+      "new_hash": "390f100aae6952f8cb7758a5fe52c251d3ff9154021ba0f2ea67647464cd2101",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:11:02+00:00",
+      "id": "acn-nis-obblighi",
+      "name": "ACN - Obblighi",
+      "url": "https://www.acn.gov.it/portale/nis/obblighi",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "8092e7497dc404bc62ccd69a5cd81a8b3821a8bf6572d19f8a552ee2190ef588",
+      "new_hash": "072fcf0acc856102c3ad1afee329b7ed55feba37c59e2c052d5dc8ffa3c04feb",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:10:59+00:00",
+      "id": "acn-nis-ambito",
+      "name": "ACN - Ambito NIS",
+      "url": "https://www.acn.gov.it/portale/nis/ambito",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "84e4099752435e480324526f3ced32c1c6179e5b64b6f55a0bea07e212487bdf",
+      "new_hash": "59b6ccaf2a54a5ddfba1fc1ad240beec03d7743dfff692fffe3fc1358279d0bb",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:10:57+00:00",
+      "id": "acn-nis-categorizzazione",
+      "name": "ACN - Categorizzazione",
+      "url": "https://www.acn.gov.it/portale/nis/categorizzazione",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "a4322708d40c754c0652d35ffa2bbbf625bb7b2c7b31575eb06b9e95d34d9e76",
+      "new_hash": "91c576ebd28b8fc33e52001ae4b7568bc3c1b62190e1f90e1dfa1d3bbce27b27",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:10:54+00:00",
+      "id": "acn-nis-modalita-specifiche",
+      "name": "ACN - Modalita e specifiche di base",
+      "url": "https://www.acn.gov.it/portale/nis/modalita-specifiche-base",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "595868d92354fbefc8e2ad23b4b0cd031cc9a6fba285afec578b8058ef725ae1",
+      "new_hash": "16015a0d683eb9c5dba75657fe49a69e6739c5b03cc1a1623aadda735f95b746",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:10:52+00:00",
+      "id": "acn-nis-registrazione",
+      "name": "ACN - Registrazione NIS",
+      "url": "https://www.acn.gov.it/portale/nis/registrazione",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "d3e67dfc8a8371b77abed7c790b8800af8c9c1ca07847e73f0fab78a60c36ce0",
+      "new_hash": "0e147df18822ca9030b2c82dc38b13c55a96b86c66822e4bc2d1b9f6fdb9b765",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:10:49+00:00",
+      "id": "acn-nis-normativa",
+      "name": "ACN - La normativa",
+      "url": "https://www.acn.gov.it/portale/nis/la-normativa",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "b84e945c3f47bb35ab43d23d9c89e7890e5d950222e0492103e0ceffe764516a",
+      "new_hash": "4946b3899203dba97612ea3d4e926a68846853fef2562911e22eed1421b0b00b",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:10:46+00:00",
+      "id": "acn-portale-nis-faq",
+      "name": "ACN - FAQ NIS",
+      "url": "https://www.acn.gov.it/portale/faq/nis",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "46e8cd01b4940598df9a299b9180de786e3038de504c48264975375d4a72ef99",
+      "new_hash": "d9b727fc5e7b3d9f20511e2a8609912266e2c8f85019db480433f9407165a212",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-30T15:10:43+00:00",
+      "id": "acn-portale-nis",
+      "name": "ACN - Portale NIS",
+      "url": "https://www.acn.gov.it/portale/nis",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "0f100c79e554a1683f519b51cf103aece2fa08626bb319e4df97995f47e85c86",
+      "new_hash": "617b247770f21691204b02141bcd0a71ba69d881e3e27e3e5a909d8de8c6e02d",
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "summary": "+2 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Scopri CSIRT Italia"
+          },
+          {
+            "op": " ",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "Alert e Bollettini"
+          },
+          {
+            "op": " ",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": " ",
+            "text": "Feed Pubblico MISP"
+          },
+          {
+            "op": " ",
+            "text": "Domande frequenti"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCC Italia"
+          },
+          {
+            "op": " ",
+            "text": "NCCA"
+          },
+          {
+            "op": " ",
+            "text": "OCSI"
+          },
+          {
+            "op": "+",
+            "text": "Glossario"
+          },
+          {
+            "op": " ",
+            "text": "E-Academy"
+          },
+          {
+            "op": " ",
+            "text": "Lavora con noi"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-11-26T14:54:24+00:00",
       "id": "acn-nis-notizie-eventi",
