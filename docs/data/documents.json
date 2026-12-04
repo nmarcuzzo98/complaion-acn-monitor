@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-03T04:46:52+00:00",
+  "last_scan": "2026-12-04T05:50:18+00:00",
   "total_tracked": 19,
   "items": [
     {
@@ -12,7 +12,7 @@
       "size": 107909,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:50:58+00:00",
-      "last_check": "2026-12-03T04:46:00+00:00",
+      "last_check": "2026-12-04T05:49:25+00:00",
       "last_modified": "2026-11-30T15:10:46+00:00",
       "last_status": "unchanged"
     },
@@ -26,7 +26,7 @@
       "size": 159580,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:50:56+00:00",
-      "last_check": "2026-12-03T04:45:57+00:00",
+      "last_check": "2026-12-04T05:49:22+00:00",
       "last_modified": "2026-11-30T15:10:43+00:00",
       "last_status": "unchanged"
     },
@@ -40,7 +40,7 @@
       "size": 103791,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:13+00:00",
-      "last_check": "2026-12-03T04:46:11+00:00",
+      "last_check": "2026-12-04T05:49:36+00:00",
       "last_modified": "2026-11-30T15:10:59+00:00",
       "last_status": "unchanged"
     },
@@ -51,10 +51,10 @@
       "type": "page",
       "category": "NIS2 - FAQ",
       "hash": "494b55b9e2e6a816858b5fb98a01f33bc827f292c639689a40aa8f31668d31f6",
-      "size": 207437,
+      "size": 207436,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:28+00:00",
-      "last_check": "2026-12-03T04:46:42+00:00",
+      "last_check": "2026-12-04T05:50:06+00:00",
       "last_modified": "2026-11-30T15:11:33+00:00",
       "last_status": "unchanged"
     },
@@ -68,7 +68,7 @@
       "size": 207035,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:16+00:00",
-      "last_check": "2026-12-03T04:46:25+00:00",
+      "last_check": "2026-12-04T05:49:49+00:00",
       "last_modified": "2026-11-30T15:11:18+00:00",
       "last_status": "unchanged"
     },
@@ -82,7 +82,7 @@
       "size": 132417,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:31+00:00",
-      "last_check": "2026-12-03T04:46:45+00:00",
+      "last_check": "2026-12-04T05:50:09+00:00",
       "last_modified": "2026-11-30T15:11:36+00:00",
       "last_status": "unchanged"
     },
@@ -96,7 +96,7 @@
       "size": 183870,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:25+00:00",
-      "last_check": "2026-12-03T04:46:38+00:00",
+      "last_check": "2026-12-04T05:50:02+00:00",
       "last_modified": "2026-11-30T15:11:30+00:00",
       "last_status": "unchanged"
     },
@@ -110,7 +110,7 @@
       "size": 127206,
       "content_type": "text/html",
       "first_seen": "2026-08-10T10:23:51+00:00",
-      "last_check": "2026-12-03T04:46:48+00:00",
+      "last_check": "2026-12-04T05:50:11+00:00",
       "last_modified": "2026-11-30T15:11:39+00:00",
       "last_status": "unchanged"
     },
@@ -124,7 +124,7 @@
       "size": 143978,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:13+00:00",
-      "last_check": "2026-12-03T04:46:21+00:00",
+      "last_check": "2026-12-04T05:49:46+00:00",
       "last_modified": "2026-11-30T15:11:14+00:00",
       "last_status": "unchanged"
     },
@@ -138,7 +138,7 @@
       "size": 160227,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:23+00:00",
-      "last_check": "2026-12-03T04:46:36+00:00",
+      "last_check": "2026-12-04T05:50:00+00:00",
       "last_modified": "2026-11-30T15:11:26+00:00",
       "last_status": "unchanged"
     },
@@ -152,7 +152,7 @@
       "size": 201345,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:34+00:00",
-      "last_check": "2026-12-03T04:46:51+00:00",
+      "last_check": "2026-12-04T05:50:16+00:00",
       "last_modified": "2026-11-30T15:11:42+00:00",
       "last_status": "unchanged"
     },
@@ -166,7 +166,7 @@
       "size": 429299,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:20+00:00",
-      "last_check": "2026-12-03T04:46:32+00:00",
+      "last_check": "2026-12-04T05:49:57+00:00",
       "last_modified": "2026-11-30T15:11:23+00:00",
       "last_status": "unchanged"
     },
@@ -180,7 +180,7 @@
       "size": 139906,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:20+00:00",
-      "last_check": "2026-12-03T04:46:19+00:00",
+      "last_check": "2026-12-04T05:49:43+00:00",
       "last_modified": "2026-11-30T15:11:10+00:00",
       "last_status": "unchanged"
     },
@@ -191,10 +191,10 @@
       "type": "page",
       "category": "NIS2 - Normativa",
       "hash": "4946b3899203dba97612ea3d4e926a68846853fef2562911e22eed1421b0b00b",
-      "size": 126587,
+      "size": 126609,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:02+00:00",
-      "last_check": "2026-12-03T04:46:02+00:00",
+      "last_check": "2026-12-04T05:49:27+00:00",
       "last_modified": "2026-11-30T15:10:49+00:00",
       "last_status": "unchanged"
     },
@@ -208,7 +208,7 @@
       "size": 113861,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:15+00:00",
-      "last_check": "2026-12-03T04:46:14+00:00",
+      "last_check": "2026-12-04T05:49:38+00:00",
       "last_modified": "2026-11-30T15:11:02+00:00",
       "last_status": "unchanged"
     },
@@ -222,7 +222,7 @@
       "size": 113375,
       "content_type": "text/html",
       "first_seen": "2026-06-17T10:06:12+00:00",
-      "last_check": "2026-12-03T04:46:16+00:00",
+      "last_check": "2026-12-04T05:49:40+00:00",
       "last_modified": "2026-11-30T15:11:08+00:00",
       "last_status": "unchanged"
     },
@@ -236,7 +236,7 @@
       "size": 108056,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:11+00:00",
-      "last_check": "2026-12-03T04:46:09+00:00",
+      "last_check": "2026-12-04T05:49:33+00:00",
       "last_modified": "2026-11-30T15:10:57+00:00",
       "last_status": "unchanged"
     },
@@ -247,10 +247,10 @@
       "type": "page",
       "category": "NIS2 - Operativo",
       "hash": "16015a0d683eb9c5dba75657fe49a69e6739c5b03cc1a1623aadda735f95b746",
-      "size": 113589,
+      "size": 113611,
       "content_type": "text/html",
       "first_seen": "2026-06-17T10:06:02+00:00",
-      "last_check": "2026-12-03T04:46:07+00:00",
+      "last_check": "2026-12-04T05:49:31+00:00",
       "last_modified": "2026-11-30T15:10:54+00:00",
       "last_status": "unchanged"
     },
@@ -264,7 +264,7 @@
       "size": 115225,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:04+00:00",
-      "last_check": "2026-12-03T04:46:04+00:00",
+      "last_check": "2026-12-04T05:49:29+00:00",
       "last_modified": "2026-11-30T15:10:52+00:00",
       "last_status": "unchanged"
     }
