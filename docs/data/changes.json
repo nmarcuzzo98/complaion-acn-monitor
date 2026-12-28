@@ -1,7 +1,49 @@
 {
-  "last_updated": "2026-12-28T07:55:34+00:00",
-  "total_events": 126,
+  "last_updated": "2026-12-28T18:51:00+00:00",
+  "total_events": 127,
   "events": [
+    {
+      "timestamp": "2026-12-28T18:50:14+00:00",
+      "id": "acn-nis-normativa",
+      "name": "ACN - La normativa",
+      "url": "https://www.acn.gov.it/portale/nis/la-normativa",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "4946b3899203dba97612ea3d4e926a68846853fef2562911e22eed1421b0b00b",
+      "new_hash": "24aa33fde2376acd80625ec3bfeba47883d72f12e74eddcc596bc7d219d7299e",
+      "diff": {
+        "added": 0,
+        "removed": 2,
+        "summary": "+0 aggiunte, -2 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": ", sentito il"
+          },
+          {
+            "op": " ",
+            "text": "Tavolo per l'attuazione della disciplina NIS"
+          },
+          {
+            "op": "-",
+            "text": "Determinazione ACN 112335/2026"
+          },
+          {
+            "op": "-",
+            "text": "- Composizione del Tavolo per l’attuazione della disciplina NIS"
+          },
+          {
+            "op": " ",
+            "text": "Determinazione ACN 276206 del 16 luglio 2025"
+          },
+          {
+            "op": " ",
+            "text": "- Organizzazione e per il funzionamento del Tavolo per l'attuazione della disciplina NIS"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-12-28T07:55:20+00:00",
       "id": "acn-portale-nis-faq-misure-di-sicurezza-e-notifica-di-incidenti",
