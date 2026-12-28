@@ -1,7 +1,97 @@
 {
-  "last_updated": "2026-12-28T00:51:20+00:00",
-  "total_events": 125,
+  "last_updated": "2026-12-28T07:55:34+00:00",
+  "total_events": 126,
   "events": [
+    {
+      "timestamp": "2026-12-28T07:55:20+00:00",
+      "id": "acn-portale-nis-faq-misure-di-sicurezza-e-notifica-di-incidenti",
+      "name": "ACN FAQ - Misure di sicurezza e notifica di incidenti",
+      "url": "https://www.acn.gov.it/portale/faq/nis/misure-di-sicurezza-e-notifica-di-incidenti",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "44333830805151f888a64af84cea77215f079dd1b3b2e4a792ce0daa92aa84a0",
+      "new_hash": "2ef16d0ac00adb669d010657a0696846e06213cf17007e567e57d4d6a06fd311",
+      "diff": {
+        "added": 10,
+        "removed": 0,
+        "summary": "+10 aggiunte, -0 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "allegato 2"
+          },
+          {
+            "op": " ",
+            "text": "della medesima determina."
+          },
+          {
+            "op": "+",
+            "text": "Si segnala che l’Agenzia ha pubblicato le"
+          },
+          {
+            "op": "+",
+            "text": "Linee guida NIS - Specifiche di base - Guida alla lettura"
+          },
+          {
+            "op": "+",
+            "text": "con le quali sono fornite indicazioni per agevolare la comprensione e l’interpretazione delle specifiche di base degli allegati tecnici."
+          },
+          {
+            "op": " ",
+            "text": "MSB.3 Qual è il termine per l’adozione delle misure di sicurezza di base?"
+          },
+          {
+            "op": " ",
+            "text": "Il termine per l’adozione delle misure di sicurezza di base si configura differentemente a seconda che il soggetto sia stato inserito nell’elenco dei soggetti NIS per la prima volta nel corso dell’anno solare 2025 o dell’anno solare 2026. In dettaglio:"
+          },
+          {
+            "op": " ",
+            "text": "allegato 4"
+          },
+          {
+            "op": " ",
+            "text": ", per i soggetti essenziali."
+          },
+          {
+            "op": "+",
+            "text": "Si segnala che l’Agenzia ha pubblicato:"
+          },
+          {
+            "op": "+",
+            "text": "le"
+          },
+          {
+            "op": "+",
+            "text": "Linee guida NIS - Specifiche di base - Guida alla lettura"
+          },
+          {
+            "op": "+",
+            "text": "con le quali sono fornite indicazioni per agevolare la comprensione e l’interpretazione delle specifiche di base degli allegati tecnici."
+          },
+          {
+            "op": "+",
+            "text": "le"
+          },
+          {
+            "op": "+",
+            "text": "Linee guida NIS - Specifiche di base - Per la definizione del processo di gestione degli incidenti di sicurezza informatica"
+          },
+          {
+            "op": "+",
+            "text": ", con le quali viene suggerito un modello per il processo di gestione degli incidenti e descritta la relazione tra le fasi del processo e le misure di sicurezza di base;"
+          },
+          {
+            "op": " ",
+            "text": "Infine, rimane sempre ferma la possibilità per i soggetti NIS di notificare, su base volontaria, incidenti non significativi, quasi-incidenti e minacce informatiche."
+          },
+          {
+            "op": " ",
+            "text": "ISB.G.2 La causa degli incidenti è rilevante per determinare se si tratta di un incidente significativo da notificare allo CSIRT Italia?"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-11-30T15:11:42+00:00",
       "id": "acn-portale-nis-faq-ruoli-e-procedure",

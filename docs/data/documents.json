@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-28T00:51:20+00:00",
+  "last_scan": "2026-12-28T07:55:34+00:00",
   "total_tracked": 19,
   "items": [
     {
@@ -12,7 +12,7 @@
       "size": 108029,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:50:58+00:00",
-      "last_check": "2026-12-28T00:50:20+00:00",
+      "last_check": "2026-12-28T07:54:42+00:00",
       "last_modified": "2026-11-30T15:10:46+00:00",
       "last_status": "unchanged"
     },
@@ -26,7 +26,7 @@
       "size": 159700,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:50:56+00:00",
-      "last_check": "2026-12-28T00:50:17+00:00",
+      "last_check": "2026-12-28T07:54:40+00:00",
       "last_modified": "2026-11-30T15:10:43+00:00",
       "last_status": "unchanged"
     },
@@ -40,7 +40,7 @@
       "size": 103911,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:13+00:00",
-      "last_check": "2026-12-28T00:50:33+00:00",
+      "last_check": "2026-12-28T07:54:53+00:00",
       "last_modified": "2026-11-30T15:10:59+00:00",
       "last_status": "unchanged"
     },
@@ -54,7 +54,7 @@
       "size": 207557,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:28+00:00",
-      "last_check": "2026-12-28T00:51:09+00:00",
+      "last_check": "2026-12-28T07:55:24+00:00",
       "last_modified": "2026-11-30T15:11:33+00:00",
       "last_status": "unchanged"
     },
@@ -68,7 +68,7 @@
       "size": 207155,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:16+00:00",
-      "last_check": "2026-12-28T00:50:49+00:00",
+      "last_check": "2026-12-28T07:55:09+00:00",
       "last_modified": "2026-11-30T15:11:18+00:00",
       "last_status": "unchanged"
     },
@@ -82,7 +82,7 @@
       "size": 132538,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:31+00:00",
-      "last_check": "2026-12-28T00:51:12+00:00",
+      "last_check": "2026-12-28T07:55:26+00:00",
       "last_modified": "2026-11-30T15:11:36+00:00",
       "last_status": "unchanged"
     },
@@ -92,13 +92,13 @@
       "url": "https://www.acn.gov.it/portale/faq/nis/misure-di-sicurezza-e-notifica-di-incidenti",
       "type": "page",
       "category": "NIS2 - FAQ",
-      "hash": "44333830805151f888a64af84cea77215f079dd1b3b2e4a792ce0daa92aa84a0",
-      "size": 183990,
+      "hash": "2ef16d0ac00adb669d010657a0696846e06213cf17007e567e57d4d6a06fd311",
+      "size": 185322,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:25+00:00",
-      "last_check": "2026-12-28T00:51:06+00:00",
-      "last_modified": "2026-11-30T15:11:30+00:00",
-      "last_status": "unchanged"
+      "last_check": "2026-12-28T07:55:20+00:00",
+      "last_modified": "2026-12-28T07:55:20+00:00",
+      "last_status": "changed"
     },
     {
       "id": "acn-portale-nis-faq-monitoraggio-vigilanza-esecuzione",
@@ -110,7 +110,7 @@
       "size": 127326,
       "content_type": "text/html",
       "first_seen": "2026-08-10T10:23:51+00:00",
-      "last_check": "2026-12-28T00:51:15+00:00",
+      "last_check": "2026-12-28T07:55:29+00:00",
       "last_modified": "2026-11-30T15:11:39+00:00",
       "last_status": "unchanged"
     },
@@ -124,7 +124,7 @@
       "size": 144098,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:13+00:00",
-      "last_check": "2026-12-28T00:50:45+00:00",
+      "last_check": "2026-12-28T07:55:06+00:00",
       "last_modified": "2026-11-30T15:11:14+00:00",
       "last_status": "unchanged"
     },
@@ -138,7 +138,7 @@
       "size": 160347,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:23+00:00",
-      "last_check": "2026-12-28T00:51:01+00:00",
+      "last_check": "2026-12-28T07:55:17+00:00",
       "last_modified": "2026-11-30T15:11:26+00:00",
       "last_status": "unchanged"
     },
@@ -152,7 +152,7 @@
       "size": 201465,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:34+00:00",
-      "last_check": "2026-12-28T00:51:19+00:00",
+      "last_check": "2026-12-28T07:55:32+00:00",
       "last_modified": "2026-11-30T15:11:42+00:00",
       "last_status": "unchanged"
     },
@@ -166,7 +166,7 @@
       "size": 429419,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:20+00:00",
-      "last_check": "2026-12-28T00:50:57+00:00",
+      "last_check": "2026-12-28T07:55:14+00:00",
       "last_modified": "2026-11-30T15:11:23+00:00",
       "last_status": "unchanged"
     },
@@ -177,10 +177,10 @@
       "type": "page",
       "category": "NIS2 - News",
       "hash": "961a99ddd6279defab628ccc777ecf752616625e3bd8c42626a0362b5e51bfde",
-      "size": 140026,
+      "size": 140048,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:20+00:00",
-      "last_check": "2026-12-28T00:50:42+00:00",
+      "last_check": "2026-12-28T07:55:02+00:00",
       "last_modified": "2026-11-30T15:11:10+00:00",
       "last_status": "unchanged"
     },
@@ -191,10 +191,10 @@
       "type": "page",
       "category": "NIS2 - Normativa",
       "hash": "4946b3899203dba97612ea3d4e926a68846853fef2562911e22eed1421b0b00b",
-      "size": 126707,
+      "size": 126692,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:02+00:00",
-      "last_check": "2026-12-28T00:50:22+00:00",
+      "last_check": "2026-12-28T07:54:44+00:00",
       "last_modified": "2026-11-30T15:10:49+00:00",
       "last_status": "unchanged"
     },
@@ -208,7 +208,7 @@
       "size": 113981,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:15+00:00",
-      "last_check": "2026-12-28T00:50:35+00:00",
+      "last_check": "2026-12-28T07:54:56+00:00",
       "last_modified": "2026-11-30T15:11:02+00:00",
       "last_status": "unchanged"
     },
@@ -222,7 +222,7 @@
       "size": 113495,
       "content_type": "text/html",
       "first_seen": "2026-06-17T10:06:12+00:00",
-      "last_check": "2026-12-28T00:50:39+00:00",
+      "last_check": "2026-12-28T07:54:58+00:00",
       "last_modified": "2026-11-30T15:11:08+00:00",
       "last_status": "unchanged"
     },
@@ -236,7 +236,7 @@
       "size": 108176,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:11+00:00",
-      "last_check": "2026-12-28T00:50:30+00:00",
+      "last_check": "2026-12-28T07:54:51+00:00",
       "last_modified": "2026-11-30T15:10:57+00:00",
       "last_status": "unchanged"
     },
@@ -250,7 +250,7 @@
       "size": 113709,
       "content_type": "text/html",
       "first_seen": "2026-06-17T10:06:02+00:00",
-      "last_check": "2026-12-28T00:50:28+00:00",
+      "last_check": "2026-12-28T07:54:49+00:00",
       "last_modified": "2026-11-30T15:10:54+00:00",
       "last_status": "unchanged"
     },
@@ -264,7 +264,7 @@
       "size": 115345,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:04+00:00",
-      "last_check": "2026-12-28T00:50:25+00:00",
+      "last_check": "2026-12-28T07:54:46+00:00",
       "last_modified": "2026-11-30T15:10:52+00:00",
       "last_status": "unchanged"
     }
