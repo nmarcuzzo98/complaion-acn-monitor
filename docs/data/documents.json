@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-28T18:51:00+00:00",
+  "last_scan": "2026-12-29T02:17:07+00:00",
   "total_tracked": 19,
   "items": [
     {
@@ -9,10 +9,10 @@
       "type": "page",
       "category": "NIS2",
       "hash": "d9b727fc5e7b3d9f20511e2a8609912266e2c8f85019db480433f9407165a212",
-      "size": 108029,
+      "size": 108057,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:50:58+00:00",
-      "last_check": "2026-12-28T18:50:12+00:00",
+      "last_check": "2026-12-29T02:16:11+00:00",
       "last_modified": "2026-11-30T15:10:46+00:00",
       "last_status": "unchanged"
     },
@@ -23,10 +23,10 @@
       "type": "page",
       "category": "NIS2",
       "hash": "617b247770f21691204b02141bcd0a71ba69d881e3e27e3e5a909d8de8c6e02d",
-      "size": 159700,
+      "size": 159728,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:50:56+00:00",
-      "last_check": "2026-12-28T18:50:09+00:00",
+      "last_check": "2026-12-29T02:16:09+00:00",
       "last_modified": "2026-11-30T15:10:43+00:00",
       "last_status": "unchanged"
     },
@@ -37,10 +37,10 @@
       "type": "page",
       "category": "NIS2 - Ambito",
       "hash": "59b6ccaf2a54a5ddfba1fc1ad240beec03d7743dfff692fffe3fc1358279d0bb",
-      "size": 103911,
+      "size": 103939,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:13+00:00",
-      "last_check": "2026-12-28T18:50:24+00:00",
+      "last_check": "2026-12-29T02:16:22+00:00",
       "last_modified": "2026-11-30T15:10:59+00:00",
       "last_status": "unchanged"
     },
@@ -54,7 +54,7 @@
       "size": 207557,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:28+00:00",
-      "last_check": "2026-12-28T18:50:49+00:00",
+      "last_check": "2026-12-29T02:16:53+00:00",
       "last_modified": "2026-11-30T15:11:33+00:00",
       "last_status": "unchanged"
     },
@@ -68,7 +68,7 @@
       "size": 207155,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:16+00:00",
-      "last_check": "2026-12-28T18:50:37+00:00",
+      "last_check": "2026-12-29T02:16:36+00:00",
       "last_modified": "2026-11-30T15:11:18+00:00",
       "last_status": "unchanged"
     },
@@ -82,7 +82,7 @@
       "size": 132538,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:31+00:00",
-      "last_check": "2026-12-28T18:50:52+00:00",
+      "last_check": "2026-12-29T02:16:56+00:00",
       "last_modified": "2026-11-30T15:11:36+00:00",
       "last_status": "unchanged"
     },
@@ -96,7 +96,7 @@
       "size": 185322,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:25+00:00",
-      "last_check": "2026-12-28T18:50:46+00:00",
+      "last_check": "2026-12-29T02:16:49+00:00",
       "last_modified": "2026-12-28T07:55:20+00:00",
       "last_status": "unchanged"
     },
@@ -110,7 +110,7 @@
       "size": 127326,
       "content_type": "text/html",
       "first_seen": "2026-08-10T10:23:51+00:00",
-      "last_check": "2026-12-28T18:50:54+00:00",
+      "last_check": "2026-12-29T02:17:01+00:00",
       "last_modified": "2026-11-30T15:11:39+00:00",
       "last_status": "unchanged"
     },
@@ -124,7 +124,7 @@
       "size": 144098,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:13+00:00",
-      "last_check": "2026-12-28T18:50:33+00:00",
+      "last_check": "2026-12-29T02:16:32+00:00",
       "last_modified": "2026-11-30T15:11:14+00:00",
       "last_status": "unchanged"
     },
@@ -138,7 +138,7 @@
       "size": 160347,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:23+00:00",
-      "last_check": "2026-12-28T18:50:43+00:00",
+      "last_check": "2026-12-29T02:16:47+00:00",
       "last_modified": "2026-11-30T15:11:26+00:00",
       "last_status": "unchanged"
     },
@@ -152,7 +152,7 @@
       "size": 201465,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:34+00:00",
-      "last_check": "2026-12-28T18:50:59+00:00",
+      "last_check": "2026-12-29T02:17:05+00:00",
       "last_modified": "2026-11-30T15:11:42+00:00",
       "last_status": "unchanged"
     },
@@ -166,7 +166,7 @@
       "size": 429419,
       "content_type": "text/html",
       "first_seen": "2026-07-14T12:04:20+00:00",
-      "last_check": "2026-12-28T18:50:41+00:00",
+      "last_check": "2026-12-29T02:16:44+00:00",
       "last_modified": "2026-11-30T15:11:23+00:00",
       "last_status": "unchanged"
     },
@@ -177,10 +177,10 @@
       "type": "page",
       "category": "NIS2 - News",
       "hash": "961a99ddd6279defab628ccc777ecf752616625e3bd8c42626a0362b5e51bfde",
-      "size": 140048,
+      "size": 140054,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:20+00:00",
-      "last_check": "2026-12-28T18:50:31+00:00",
+      "last_check": "2026-12-29T02:16:29+00:00",
       "last_modified": "2026-11-30T15:11:10+00:00",
       "last_status": "unchanged"
     },
@@ -191,12 +191,12 @@
       "type": "page",
       "category": "NIS2 - Normativa",
       "hash": "24aa33fde2376acd80625ec3bfeba47883d72f12e74eddcc596bc7d219d7299e",
-      "size": 126528,
+      "size": 126556,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:02+00:00",
-      "last_check": "2026-12-28T18:50:14+00:00",
+      "last_check": "2026-12-29T02:16:13+00:00",
       "last_modified": "2026-12-28T18:50:14+00:00",
-      "last_status": "changed"
+      "last_status": "unchanged"
     },
     {
       "id": "acn-nis-obblighi",
@@ -205,10 +205,10 @@
       "type": "page",
       "category": "NIS2 - Obblighi",
       "hash": "072fcf0acc856102c3ad1afee329b7ed55feba37c59e2c052d5dc8ffa3c04feb",
-      "size": 113981,
+      "size": 114013,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:15+00:00",
-      "last_check": "2026-12-28T18:50:26+00:00",
+      "last_check": "2026-12-29T02:16:24+00:00",
       "last_modified": "2026-11-30T15:11:02+00:00",
       "last_status": "unchanged"
     },
@@ -219,10 +219,10 @@
       "type": "page",
       "category": "NIS2 - Operativo",
       "hash": "390f100aae6952f8cb7758a5fe52c251d3ff9154021ba0f2ea67647464cd2101",
-      "size": 113495,
+      "size": 113523,
       "content_type": "text/html",
       "first_seen": "2026-06-17T10:06:12+00:00",
-      "last_check": "2026-12-28T18:50:29+00:00",
+      "last_check": "2026-12-29T02:16:27+00:00",
       "last_modified": "2026-11-30T15:11:08+00:00",
       "last_status": "unchanged"
     },
@@ -233,10 +233,10 @@
       "type": "page",
       "category": "NIS2 - Operativo",
       "hash": "91c576ebd28b8fc33e52001ae4b7568bc3c1b62190e1f90e1dfa1d3bbce27b27",
-      "size": 108176,
+      "size": 108204,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:11+00:00",
-      "last_check": "2026-12-28T18:50:22+00:00",
+      "last_check": "2026-12-29T02:16:20+00:00",
       "last_modified": "2026-11-30T15:10:57+00:00",
       "last_status": "unchanged"
     },
@@ -250,7 +250,7 @@
       "size": 113709,
       "content_type": "text/html",
       "first_seen": "2026-06-17T10:06:02+00:00",
-      "last_check": "2026-12-28T18:50:19+00:00",
+      "last_check": "2026-12-29T02:16:18+00:00",
       "last_modified": "2026-11-30T15:10:54+00:00",
       "last_status": "unchanged"
     },
@@ -261,10 +261,10 @@
       "type": "page",
       "category": "NIS2 - Operativo",
       "hash": "0e147df18822ca9030b2c82dc38b13c55a96b86c66822e4bc2d1b9f6fdb9b765",
-      "size": 115345,
+      "size": 115311,
       "content_type": "text/html",
       "first_seen": "2026-06-17T09:59:04+00:00",
-      "last_check": "2026-12-28T18:50:17+00:00",
+      "last_check": "2026-12-29T02:16:15+00:00",
       "last_modified": "2026-11-30T15:10:52+00:00",
       "last_status": "unchanged"
     }
